@@ -1,5 +1,5 @@
 require('dotenv').config();
-const { sendEmail } = require('./config/email'); // adjust path if needed
+const { sendEmail } = require('../config/email'); // adjust path if needed
 
 async function testEmail() {
   try {

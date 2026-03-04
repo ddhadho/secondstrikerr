@@ -266,24 +266,6 @@ POST /api/mpesa/b2c/queue    - B2C timeout callback
 
 Building SecondStriker taught me critical production engineering lessons:
 
----
-
-## Project Status
-
-This project is a **portfolio piece** demonstrating backend and full-stack development skills. It is feature-complete as designed for its portfolio purpose, but not actively maintained for new feature development unless specifically requested or for critical bug fixes.
-
----
-
-## Contributing
-
-As a portfolio project, direct contributions via pull requests are not the primary focus. However, I welcome:
-
--   **Bug Reports**: Please open an issue if you find any bugs.
--   **Feature Suggestions**: Feel free to open an issue to suggest new features or improvements.
--   **Feedback**: Any constructive feedback on the code, architecture, or documentation is highly appreciated!
-
----
-
 ### 1. **Payment System Reliability**
 - Idempotency is non-negotiable for financial transactions
 - Always use database transactions (ACID) for money operations
@@ -313,6 +295,22 @@ As a portfolio project, direct contributions via pull requests are not the prima
 ### 6. **Containerization with Docker**
 - How to use Docker Compose for consistent local development environments.
 - Benefits of containerization for isolation, portability, and simplified setup.
+
+---
+
+## Project Status
+
+This project is a **portfolio piece** demonstrating backend and full-stack development skills. It is feature-complete as designed for its portfolio purpose, but not actively maintained for new feature development unless specifically requested or for critical bug fixes.
+
+---
+
+## Contributing
+
+Direct contributions are welcome:
+
+-   **Bug Reports**: Please open an issue if you find any bugs.
+-   **Feature Suggestions**: Feel free to open an issue to suggest new features or improvements.
+-   **Feedback**: Any constructive feedback on the code, architecture, or documentation is highly appreciated!
 
 ---
 
