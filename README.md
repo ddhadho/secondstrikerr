@@ -28,12 +28,6 @@ This is a **portfolio project** built to demonstrate backend engineering capabil
 
 ## Screenshots
 
-> **Note**: Add 3-4 screenshots here showing:
-> 1. Tournament dashboard
-> 2. Wallet interface (deposit/withdraw)
-> 3. Match results/standings
-> 4. Admin panel (if exists)
-
 ### Tournament Dashboard
    ![Dashboard](screenshots/details.png)
    
